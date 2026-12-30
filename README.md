@@ -1,0 +1,1 @@
+# B10M-diath-queConnect-en-objets
